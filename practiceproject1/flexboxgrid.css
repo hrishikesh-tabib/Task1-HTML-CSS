@@ -1,0 +1,29 @@
+.mainbody{
+    height: 800px;
+    display: flex;
+    border: 4px solid black;
+    justify-content: space-evenly; /* for aligning along horrixontal main axis */
+    align-items: center; /* for aligning along vertical cross axis */
+    flex-direction: row; /* to decide main and cross axis with horizontal and centre */
+    flex-wrap: nowrap; /* to make ur website responsive, ie to make elements shift to next row on reducing screen size. */
+    align-content: space-evenly; /* to decide layout of overall global main and cross axes */
+}
+
+
+
+.box{
+    flex-grow: 1; /* to grow box on increasing viewpoll*/
+    flex-shrink: 1; /* to shrink boxes on reducing viewpoll*/
+    
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    font-size: 40px;
+    color: #f4f4f4;
+    background-color: rgb(163, 83, 2);
+    border: 4px solid #f4f4f4;
+    border-radius: 20px;
+}

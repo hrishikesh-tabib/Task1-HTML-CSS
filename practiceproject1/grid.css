@@ -1,0 +1,41 @@
+.container{
+    display: grid;
+    grid-template-areas: "head head head"
+                         "side art art"
+                         "side art art"
+                         "subh subh temp"
+                         "subh subh temp"
+                         "foot foot foot";
+
+    /* flex-wrap: wrap; */
+}
+
+.item{
+    /* padding: 2em; */
+    color: antiquewhite;
+    background-color: coral;
+    border-radius: 10px;
+    border: 4px solid white;
+    font-size: 2em;
+    height: 22vh;
+
+}
+
+.item1{
+    grid-area: head;
+}
+.item2{
+    grid-area: side;
+}
+.item3{
+    grid-area: art;
+}
+.item4{
+    grid-area: subh;
+}
+.item5{
+    grid-area: temp;
+}
+.item6{
+    grid-area: foot;
+}
